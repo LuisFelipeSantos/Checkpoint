@@ -24,6 +24,21 @@ Protótipo de um aplicativo para organizar jogos, tarefas, anotações, pastas, 
 
 Abra `dist/index.html` no navegador ou sirva a pasta `dist` com um servidor HTTP local.
 
+## Testes automatizados
+
+Os testes E2E usam Playwright e são executados antes de cada publicação no GitHub Pages.
+
+```bash
+pnpm install
+pnpm exec playwright install chromium
+pnpm test
+```
+
+- `pnpm test:public`: autenticação pública e contratos responsivos, sem alterar dados.
+- `pnpm test:authenticated`: navegação e CRUD real em uma conta exclusiva de QA.
+
+Copie `.env.example` para `.env` somente no ambiente local. Os testes autenticados exigem `E2E_EMAIL`, `E2E_PASSWORD` e `E2E_ALLOW_WRITES=true`. Nunca use a conta principal nem publique essas credenciais.
+
 ## Versões
 
 O projeto usa versionamento semântico. As versões estáveis são identificadas por tags como `v0.1.0`.

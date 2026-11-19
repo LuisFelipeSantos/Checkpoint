@@ -1,0 +1,18 @@
+{
+  "name": "checkpoint",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.25.0",
+  "scripts": {
+    "test": "playwright test",
+    "test:public": "playwright test tests/e2e/public-auth.spec.js tests/e2e/layout.spec.js",
+    "test:authenticated": "playwright test tests/e2e/authenticated.spec.js",
+    "test:headed": "playwright test --headed",
+    "test:report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "http-server": "14.1.1"
+  }
+}

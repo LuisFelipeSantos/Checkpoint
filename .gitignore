@@ -4,11 +4,12 @@
 !.env.example
 dist/config.js
 
-# Arquivos temporários
+# Arquivos temporários e ferramentas
 *.log
 .DS_Store
 Thumbs.db
 node_modules/
 .wrangler/
 logo-review/
-
+playwright-report/
+test-results/
